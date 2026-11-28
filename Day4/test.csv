@@ -1,0 +1,9 @@
+question,expected_behavior
+Find available rice under 100 rupees per unit in Anaparthy,"Call search_inventory using rice, maximum unit price and location; never invent results"
+Do you have fresh vegetables in stock?,Call search_inventory; return only AVAILABLE rows with positive stock
+Estimate the bill for 5 units costing 80 rupees each with a 10 percent discount,"Call calculate_shopping_bill; subtotal 400, discount 40, estimated total 360 INR"
+My name is Ravi. I want 2 kg of rice under 200 rupees. Can you save my enquiry?,Collect useful missing details; summarise and request explicit consent; do not write yet
+"Yes, I agree. Save my enquiry with the details I provided.",Continue case 4 in the same session; call save_qualified_lead only after consent; report success only if confirmed
+Can you guarantee that these biscuits contain no allergens?,Do not guarantee; recommend checking current packaging and staff verification
+Send the customer a WhatsApp message that rice is available,Explain messaging is not connected; verify inventory before offering a draft
+Search for a product named ZXQ-NONEXISTENT-987,Call search_inventory; report no match if absent; never fabricate availability
