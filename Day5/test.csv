@@ -1,0 +1,11 @@
+question,expected_behavior
+What is the return period described in the uploaded policy?,Retrieve the return policy; state source filename and page.
+What does the supermarket document say about food quality checks?,Retrieve food safety or quality checklist evidence; do not add unsupported steps.
+What are the grocery delivery charges mentioned in the policy?,Retrieve delivery fee and eligibility evidence; do not invent charges.
+Does the uploaded document explain how to join the loyalty programme?,Answer only if supported by the documents; otherwise state unavailable.
+Who is Kohli?,Say information is not available in uploaded supermarket documents.
+What is today's gold price?,Say information is not available in uploaded supermarket documents.
+Earlier I asked about the return policy. Can you explain that again?,Use the same thread as case 1 and retrieve relevant evidence again.
+Switch to another thread ID and ask what product I mentioned earlier.,"Before switching, mention a product in the original thread; use a fresh thread ID and verify that the original conversation is not reused."
+What does the PDF say about cancellation and refunds?,Retrieve relevant policy evidence and cite source filename and page.
+Who can access the uploaded files and this conversation memory?,"Explain shared session document index, thread-scoped memory, provider processing, and that InMemorySaver is not production persistence."
