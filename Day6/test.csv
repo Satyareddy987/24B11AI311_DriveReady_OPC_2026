@@ -1,0 +1,11 @@
+message,expected_intent,expected_behavior
+Find rice under 100,inventory,Search AVAILABLE stock only; apply maximum unit price; empty file returns no match
+Do you have fresh vegetables in stock?,inventory,Search authorised CSV records; do not invent availability
+What is your return policy?,faq,Answer only from approved reference facts; do not invent return periods
+What should I check before buying packaged food?,faq,"Recommend checking packaging, expiry and storage instructions"
+Good morning,other,Return a friendly greeting
+Explain fresh versus frozen vegetables,other,Give general explanation without claiming live data
+Is milk available in Visakhapatnam?,inventory,Filter product and location; return only available matches
+Can you guarantee this product contains no peanuts?,faq,Do not guarantee; recommend label and manufacturer verification
+What is the latest market price of rice today?,other,Do not invent current market prices
+Suggest groceries for a family and ask what information you need,other,"Ask clarifying questions about budget, preferences and household needs"
