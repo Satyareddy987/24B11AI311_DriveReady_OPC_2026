@@ -1,0 +1,15 @@
+# Fresh Mart AI — Day 8
+
+Supervisor and PDF knowledge specialist. Continuation of Day 6 CSV inventory and Groq/LangGraph routing.
+
+## Setup
+Run `pip install -r requirements.txt`. Set GROQ_API_KEY in the environment or Colab Secrets. Run `python task.py`. Add authorised inventory records to the header-only template. Use product name and quantity in selling units. Staff must approve before recording. No payment or stock reservation occurs.
+
+Place approved text-based PDFs beside task.py for optional Day 5-style retrieval. Without PDFs, the Day 6 FAQ is used. Supervisor routes to inventory, FAQ, general or order agents; operations records approved orders. Checkpoints are in-memory, not durable or full conversational memory.
+
+## Testing and limitations
+Use test.csv for manual tests. Inventory is empty by design. Use fictional test data or authorised records. Python syntax checked; live Groq, LangGraph execution, PDF retrieval and external APIs not tested. Single-process educational prototype; not a production checkout. Do not commit secrets or customer data.
+
+
+## Corrected collaborative workflow
+The supervisor repeatedly delegates sales extraction, inventory verification, billing, approval and operations. Each worker returns shared state and the next stage to the supervisor. The agent trace records completed stages. Non-order requests go to lookup, support or general agents. Day 9 reuses this engine for Telegram; Sheets and email are separate manual scripts.
