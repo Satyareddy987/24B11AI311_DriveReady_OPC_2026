@@ -1,0 +1,5 @@
+scenario,expected
+Empty inventory,No order saved
+"Unique available product, approve",Approved record saved once
+"Unique available product, decline",No order saved
+Insufficient stock,No approval requested
